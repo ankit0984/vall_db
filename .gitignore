@@ -18,7 +18,25 @@
 /out/
 
 #docker
+docker/
 fix-permissions.sh
+drizzle/
+
+# agents
+.agents/
+.claude/
+.mcpjam/
+.qwen/
+.zencoder/
+.trae/
+.kiro/
+.qoder/
+.kilocode/
+.augment/
+.windsurf/
+.idea/
+
+
 
 
 
@@ -44,3 +62,5 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+/generated/prisma
